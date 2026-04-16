@@ -1,0 +1,146 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: https://testing.geekqa.net/public_html/public/index.php
+        - img [ref=e5]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php
+            - text: Home
+            - generic [ref=e10]: 
+        - listitem [ref=e11]:
+          - link "My Orders" [ref=e12] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/my-orders
+            - text: My Orders
+            - generic [ref=e13]: 
+        - listitem [ref=e14]:
+          - link "Wishlist" [ref=e15] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/favorites
+            - text: Wishlist
+            - generic [ref=e16]: 
+        - listitem [ref=e17]:
+          - link "Cart ( 0 )" [ref=e18] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/cart
+            - text: Cart ( 0 )
+            - generic [ref=e19]: 
+        - listitem [ref=e20]:
+          - link "Login" [ref=e21] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/SignUp
+            - text: Login
+            - generic [ref=e22]: 
+  - generic [ref=e25]:
+    - generic [ref=e27]:
+      - heading "Sign Up" [level=3] [ref=e28]
+      - paragraph [ref=e29]: Sign up for a GeekQA and More Loyalty Rewards Account
+      - generic [ref=e30]:
+        - textbox "Phone Number" [ref=e31]: "1234567890"
+        - generic [ref=e32]: 
+      - generic [ref=e33]:
+        - textbox "Email" [ref=e34]: test@example.com
+        - generic [ref=e35]: 
+        - text: Email Already Taken
+      - generic [ref=e36]:
+        - textbox "Username" [ref=e37]: testuser
+        - generic [ref=e38]: 
+        - text: Username Already Taken
+      - generic [ref=e39]:
+        - textbox "First Name" [ref=e40]: Test
+        - generic [ref=e41]: 
+      - generic [ref=e42]:
+        - textbox "Last Name" [ref=e43]: User
+        - generic [ref=e44]: 
+      - generic [ref=e45]:
+        - textbox "Password" [ref=e46]
+        - generic [ref=e47]: 
+      - generic [ref=e48]:
+        - textbox "Confirm Password" [ref=e49]
+        - generic [ref=e50]: 
+      - button "Sign Up" [ref=e51] [cursor=pointer]:
+        - text: Sign Up
+        - generic [ref=e52]: 
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - heading "Login" [level=3] [ref=e55]
+        - paragraph [ref=e56]: Already have an account?
+        - generic [ref=e57]:
+          - textbox "Email" [active] [ref=e58]
+          - generic [ref=e59]: 
+        - generic [ref=e60]:
+          - textbox "Password" [ref=e61]
+          - generic [ref=e62]: 
+        - button "Login" [ref=e63] [cursor=pointer]:
+          - text: Login
+          - generic [ref=e64]: 
+      - heading "Checkout as Guest" [level=3] [ref=e65]
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - textbox "Phone Number" [ref=e68]
+          - generic [ref=e69]: 
+        - generic [ref=e70]:
+          - textbox "First Name" [ref=e71]
+          - generic [ref=e72]: 
+        - generic [ref=e73]:
+          - textbox "Last Name" [ref=e74]
+          - generic [ref=e75]: 
+        - button "Checkout as Guest" [ref=e76] [cursor=pointer]:
+          - text: Checkout as Guest
+          - generic [ref=e77]: 
+  - contentinfo [ref=e78]:
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - link [ref=e84] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php
+            - img [ref=e85]
+          - paragraph [ref=e87]: An online shop for geeky stuff
+        - generic [ref=e88]:
+          - link "buggystore@geekqa.com" [ref=e89] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e90]
+            - text: buggystore@geekqa.com
+          - 'link "Phone : (064) 332 1233" [ref=e91] [cursor=pointer]':
+            - /url: ""
+            - img [ref=e92]
+            - text: "Phone : (064) 332 1233"
+          - link "450 Wall Street , USA, New York" [ref=e93] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e94]
+            - text: 450 Wall Street , USA, New York
+      - generic [ref=e95]:
+        - heading "INFORMATION" [level=4] [ref=e96]
+        - list [ref=e97]:
+          - listitem [ref=e98]:
+            - link "New Collection" [ref=e99] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e100]:
+            - link "About Store" [ref=e101] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e102]:
+            - link "Contact Us" [ref=e103] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e104]:
+            - link "Latest News" [ref=e105] [cursor=pointer]:
+              - /url: ""
+      - generic [ref=e108]:
+        - heading "ABOUT THE STORE" [level=4] [ref=e109]
+        - paragraph [ref=e110]: This site is a resource of a Software Testing course created by Esteban Balvin. Copyrights reserved. www.geekqa.net
+        - link "www.geekqa.net" [ref=e112] [cursor=pointer]:
+          - /url: ""
+        - generic [ref=e113]:
+          - link [ref=e114] [cursor=pointer]:
+            - /url: https://www.facebook.com/geekqa
+            - img [ref=e115]
+          - link [ref=e116] [cursor=pointer]:
+            - /url: https://www.instagram.com/geekqa/
+            - img [ref=e117]
+          - link [ref=e118] [cursor=pointer]:
+            - /url: https://twitter.com/geekqa
+            - img [ref=e119]
+          - link [ref=e120] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e121]
+          - link [ref=e122] [cursor=pointer]:
+            - /url: https://www.youtube.com/geekqa
+            - img [ref=e123]

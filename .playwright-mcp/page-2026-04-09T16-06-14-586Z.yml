@@ -1,0 +1,123 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: https://testing.geekqa.net/public_html/public/index.php
+        - img [ref=e5]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "My Orders" [ref=e9] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/my-orders
+        - listitem [ref=e10]:
+          - link "Wishlist" [ref=e11] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/favorites
+        - listitem [ref=e12]:
+          - link "Cart ( 0 )" [ref=e13] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/cart
+        - listitem [ref=e14]:
+          - link "Login" [ref=e15] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/SignUp
+    - generic [ref=e16]:
+      - textbox "Search Store" [ref=e17]
+      - img [ref=e18]
+      - list [ref=e19]
+  - generic [ref=e20]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "Find your favourite product" [level=1] [ref=e24]:
+          - text: Find your favourite
+          - text: product
+        - paragraph [ref=e25]:
+          - text: 1. Sign up or login
+          - text: 2. Add your products to the cart
+          - text: 3. Select wrapping
+          - text: 4. Proceed to checkout
+          - text: 5. Make a payment
+        - list [ref=e26]
+      - img [ref=e28]
+    - generic [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e37]:
+          - img [ref=e38]
+          - heading "Computers" [level=5] [ref=e39]
+        - generic [ref=e42]:
+          - img [ref=e43]
+          - heading "Phones" [level=5] [ref=e44]
+        - generic [ref=e47]:
+          - img [ref=e48]
+          - heading "Cameras" [level=5] [ref=e49]
+        - generic [ref=e52]:
+          - img [ref=e53]
+          - heading "Digital Downloads" [level=5] [ref=e54]
+        - generic [ref=e57]:
+          - img [ref=e58]
+          - heading "Gaming" [level=5] [ref=e59]
+        - generic [ref=e62]:
+          - img [ref=e63]
+          - heading "Networking" [level=5] [ref=e64]
+        - generic [ref=e67]:
+          - img [ref=e68]
+          - heading "Cameras" [level=5] [ref=e69]
+      - generic:
+        - button "Previous" [ref=e70] [cursor=pointer]: ‹
+        - button "Next" [ref=e71] [cursor=pointer]: ›
+      - generic [ref=e72]:
+        - button
+        - button
+  - contentinfo [ref=e73]:
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - link [ref=e79] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php
+            - img [ref=e80]
+          - paragraph [ref=e82]: An online shop for geeky stuff
+        - generic [ref=e83]:
+          - link "buggystore@geekqa.com" [ref=e84] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e85]
+            - text: buggystore@geekqa.com
+          - 'link "Phone : (064) 332 1233" [ref=e86] [cursor=pointer]':
+            - /url: ""
+            - img [ref=e87]
+            - text: "Phone : (064) 332 1233"
+          - link "450 Wall Street , USA, New York" [ref=e88] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e89]
+            - text: 450 Wall Street , USA, New York
+      - generic [ref=e90]:
+        - heading "INFORMATION" [level=4] [ref=e91]
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "New Collection" [ref=e94] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e95]:
+            - link "About Store" [ref=e96] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e97]:
+            - link "Contact Us" [ref=e98] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e99]:
+            - link "Latest News" [ref=e100] [cursor=pointer]:
+              - /url: ""
+      - generic [ref=e103]:
+        - heading "ABOUT THE STORE" [level=4] [ref=e104]
+        - paragraph [ref=e105]: This site is a resource of a Software Testing course created by Esteban Balvin. Copyrights reserved. www.geekqa.net
+        - link "www.geekqa.net" [ref=e107] [cursor=pointer]:
+          - /url: ""
+        - generic [ref=e108]:
+          - link [ref=e109] [cursor=pointer]:
+            - /url: https://www.facebook.com/geekqa
+            - img [ref=e110]
+          - link [ref=e111] [cursor=pointer]:
+            - /url: https://www.instagram.com/geekqa/
+            - img [ref=e112]
+          - link [ref=e113] [cursor=pointer]:
+            - /url: https://twitter.com/geekqa
+            - img [ref=e114]
+          - link [ref=e115] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e116]
+          - link [ref=e117] [cursor=pointer]:
+            - /url: https://www.youtube.com/geekqa
+            - img [ref=e118]

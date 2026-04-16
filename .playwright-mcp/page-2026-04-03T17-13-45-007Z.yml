@@ -1,0 +1,618 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - heading "EliteFootball" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Champions & Libertadores World Explorer
+      - generic [ref=e9]: 60 Gigantes • 113 Votos Totales
+  - generic [ref=e11]:
+    - generic [ref=e12]: "Actividad Global:"
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: Juju
+        - generic [ref=e19]: desde
+        - generic [ref=e20]: ja
+        - generic [ref=e21]: apoyó a
+        - generic [ref=e23]: AC Milan
+      - generic [ref=e24]:
+        - generic [ref=e25]: Juju
+        - generic [ref=e26]: desde
+        - generic [ref=e27]: ja
+        - generic [ref=e28]: apoyó a
+        - generic [ref=e30]: AC Milan
+      - generic [ref=e31]:
+        - generic [ref=e32]: prueba ces
+        - generic [ref=e33]: desde
+        - generic [ref=e34]: México
+        - generic [ref=e35]: apoyó a
+        - generic [ref=e37]: Real Madrid CF
+      - generic [ref=e38]:
+        - generic [ref=e39]: pere
+        - generic [ref=e40]: desde
+        - generic [ref=e41]: Catalunya
+        - generic [ref=e42]: apoyó a
+        - generic [ref=e44]: Real Madrid CF
+      - generic [ref=e45]:
+        - generic [ref=e46]: Gemini Explorer
+        - generic [ref=e47]: desde
+        - generic [ref=e48]: AI Lab
+        - generic [ref=e49]: apoyó a
+        - generic [ref=e51]: Real Madrid CF
+      - generic [ref=e52]:
+        - generic [ref=e53]: Gemini Agent
+        - generic [ref=e54]: desde
+        - generic [ref=e55]: AI Lab
+        - generic [ref=e56]: apoyó a
+        - generic [ref=e58]: Real Madrid CF
+      - generic [ref=e59]:
+        - generic [ref=e60]: Test User
+        - generic [ref=e61]: desde
+        - generic [ref=e62]: Test Country
+        - generic [ref=e63]: apoyó a
+        - generic [ref=e65]: Real Madrid CF
+      - generic [ref=e66]:
+        - generic [ref=e67]: Yang
+        - generic [ref=e68]: desde
+        - generic [ref=e69]: Mexico
+        - generic [ref=e70]: apoyó a
+        - generic [ref=e72]: FC Barcelona
+      - generic [ref=e73]:
+        - generic [ref=e74]: Test QA
+        - generic [ref=e75]: desde
+        - generic [ref=e76]: Mexico
+        - generic [ref=e77]: apoyó a
+        - generic [ref=e79]: Real Madrid CF
+      - generic [ref=e80]:
+        - generic [ref=e81]: Test QA
+        - generic [ref=e82]: desde
+        - generic [ref=e83]: Mexico
+        - generic [ref=e84]: apoyó a
+        - generic [ref=e86]: Real Madrid CF
+  - main [ref=e87]:
+    - generic [ref=e88]:
+      - generic [ref=e90]: 
+      - heading " Favoritos de la Comunidad (Top Votos)" [level=2] [ref=e91]:
+        - generic [ref=e93]: 
+        - text: Favoritos de la Comunidad (Top Votos)
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - generic [ref=e98]: 
+        - textbox "Busca un club, jugador o país..." [ref=e99]
+      - generic [ref=e100]:
+        - combobox [ref=e101] [cursor=pointer]:
+          - option "🏆 Todas Ligas" [selected]
+          - option "UCL Europa"
+          - option "Lib. América"
+        - combobox [ref=e102] [cursor=pointer]:
+          - option "🌍 Todos Países" [selected]
+          - option "Argentina"
+          - option "Brazil"
+          - option "Chile"
+          - option "Colombia"
+          - option "Ecuador"
+          - option "England"
+          - option "France"
+          - option "Germany"
+          - option "Italy"
+          - option "Netherlands"
+          - option "Paraguay"
+          - option "Peru"
+          - option "Portugal"
+          - option "Scotland"
+          - option "Spain"
+          - option "Uruguay"
+    - generic [ref=e103]:
+      - generic [ref=e108] [cursor=pointer]:
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - img "Real Madrid CF" [ref=e111]
+            - generic [ref=e112]: UCL
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - generic [ref=e115]: 
+              - text: "15"
+            - paragraph [ref=e116]: Títulos
+        - heading "Real Madrid CF" [level=3] [ref=e117]
+        - generic [ref=e118]:
+          - img "Spain" [ref=e119]
+          - generic [ref=e120]: Spain
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: Ediciones
+            - paragraph [ref=e124]: "54"
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: Votos
+            - paragraph [ref=e127]: "58"
+      - generic [ref=e132] [cursor=pointer]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - img "AC Milan" [ref=e135]
+            - generic [ref=e136]: UCL
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: 
+              - text: "7"
+            - paragraph [ref=e140]: Títulos
+        - heading "AC Milan" [level=3] [ref=e141]
+        - generic [ref=e142]:
+          - img "Italy" [ref=e143]
+          - generic [ref=e144]: Italy
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - paragraph [ref=e147]: Ediciones
+            - paragraph [ref=e148]: "31"
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: Votos
+            - paragraph [ref=e151]: "5"
+      - generic [ref=e156] [cursor=pointer]:
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - img "Independiente" [ref=e159]
+            - generic [ref=e160]: LIB
+          - generic [ref=e161]:
+            - generic [ref=e162]:
+              - generic [ref=e163]: 
+              - text: "7"
+            - paragraph [ref=e164]: Títulos
+        - heading "Independiente" [level=3] [ref=e165]
+        - generic [ref=e166]:
+          - img "Argentina" [ref=e167]
+          - generic [ref=e168]: Argentina
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - paragraph [ref=e171]: Ediciones
+            - paragraph [ref=e172]: "20"
+          - generic [ref=e173]:
+            - paragraph [ref=e174]: Votos
+            - paragraph [ref=e175]: "2"
+      - generic [ref=e180] [cursor=pointer]:
+        - generic [ref=e181]:
+          - generic [ref=e182]:
+            - img "Bayern Munich" [ref=e183]
+            - generic [ref=e184]: UCL
+          - generic [ref=e185]:
+            - generic [ref=e186]:
+              - generic [ref=e187]: 
+              - text: "6"
+            - paragraph [ref=e188]: Títulos
+        - heading "Bayern Munich" [level=3] [ref=e189]
+        - generic [ref=e190]:
+          - img "Germany" [ref=e191]
+          - generic [ref=e192]: Germany
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - paragraph [ref=e195]: Ediciones
+            - paragraph [ref=e196]: "40"
+          - generic [ref=e197]:
+            - paragraph [ref=e198]: Votos
+            - paragraph [ref=e199]: "1"
+      - generic [ref=e204] [cursor=pointer]:
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - img "Boca Juniors" [ref=e207]
+            - generic [ref=e208]: LIB
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - generic [ref=e211]: 
+              - text: "6"
+            - paragraph [ref=e212]: Títulos
+        - heading "Boca Juniors" [level=3] [ref=e213]
+        - generic [ref=e214]:
+          - img "Argentina" [ref=e215]
+          - generic [ref=e216]: Argentina
+        - generic [ref=e217]:
+          - generic [ref=e218]:
+            - paragraph [ref=e219]: Ediciones
+            - paragraph [ref=e220]: "32"
+          - generic [ref=e221]:
+            - paragraph [ref=e222]: Votos
+            - paragraph [ref=e223]: "7"
+      - generic [ref=e228] [cursor=pointer]:
+        - generic [ref=e229]:
+          - generic [ref=e230]:
+            - img "Liverpool FC" [ref=e231]
+            - generic [ref=e232]: UCL
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - generic [ref=e235]: 
+              - text: "6"
+            - paragraph [ref=e236]: Títulos
+        - heading "Liverpool FC" [level=3] [ref=e237]
+        - generic [ref=e238]:
+          - img "England" [ref=e239]
+          - generic [ref=e240]: England
+        - generic [ref=e241]:
+          - generic [ref=e242]:
+            - paragraph [ref=e243]: Ediciones
+            - paragraph [ref=e244]: "25"
+          - generic [ref=e245]:
+            - paragraph [ref=e246]: Votos
+            - paragraph [ref=e247]: "5"
+      - generic [ref=e252] [cursor=pointer]:
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - img "Peñarol" [ref=e255]
+            - generic [ref=e256]: LIB
+          - generic [ref=e257]:
+            - generic [ref=e258]:
+              - generic [ref=e259]: 
+              - text: "5"
+            - paragraph [ref=e260]: Títulos
+        - heading "Peñarol" [level=3] [ref=e261]
+        - generic [ref=e262]:
+          - img "Uruguay" [ref=e263]
+          - generic [ref=e264]: Uruguay
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - paragraph [ref=e267]: Ediciones
+            - paragraph [ref=e268]: "49"
+          - generic [ref=e269]:
+            - paragraph [ref=e270]: Votos
+            - paragraph [ref=e271]: "0"
+      - generic [ref=e276] [cursor=pointer]:
+        - generic [ref=e277]:
+          - generic [ref=e278]:
+            - img "FC Barcelona" [ref=e279]
+            - generic [ref=e280]: UCL
+          - generic [ref=e281]:
+            - generic [ref=e282]:
+              - generic [ref=e283]: 
+              - text: "5"
+            - paragraph [ref=e284]: Títulos
+        - heading "FC Barcelona" [level=3] [ref=e285]
+        - generic [ref=e286]:
+          - img "Spain" [ref=e287]
+          - generic [ref=e288]: Spain
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - paragraph [ref=e291]: Ediciones
+            - paragraph [ref=e292]: "34"
+          - generic [ref=e293]:
+            - paragraph [ref=e294]: Votos
+            - paragraph [ref=e295]: "25"
+      - generic [ref=e300] [cursor=pointer]:
+        - generic [ref=e301]:
+          - generic [ref=e302]:
+            - img "River Plate" [ref=e303]
+            - generic [ref=e304]: LIB
+          - generic [ref=e305]:
+            - generic [ref=e306]:
+              - generic [ref=e307]: 
+              - text: "4"
+            - paragraph [ref=e308]: Títulos
+        - heading "River Plate" [level=3] [ref=e309]
+        - generic [ref=e310]:
+          - img "Argentina" [ref=e311]
+          - generic [ref=e312]: Argentina
+        - generic [ref=e313]:
+          - generic [ref=e314]:
+            - paragraph [ref=e315]: Ediciones
+            - paragraph [ref=e316]: "40"
+          - generic [ref=e317]:
+            - paragraph [ref=e318]: Votos
+            - paragraph [ref=e319]: "2"
+      - generic [ref=e324] [cursor=pointer]:
+        - generic [ref=e325]:
+          - generic [ref=e326]:
+            - img "Ajax Amsterdam" [ref=e327]
+            - generic [ref=e328]: UCL
+          - generic [ref=e329]:
+            - generic [ref=e330]:
+              - generic [ref=e331]: 
+              - text: "4"
+            - paragraph [ref=e332]: Títulos
+        - heading "Ajax Amsterdam" [level=3] [ref=e333]
+        - generic [ref=e334]:
+          - img "Netherlands" [ref=e335]
+          - generic [ref=e336]: Netherlands
+        - generic [ref=e337]:
+          - generic [ref=e338]:
+            - paragraph [ref=e339]: Ediciones
+            - paragraph [ref=e340]: "38"
+          - generic [ref=e341]:
+            - paragraph [ref=e342]: Votos
+            - paragraph [ref=e343]: "1"
+      - generic [ref=e348] [cursor=pointer]:
+        - generic [ref=e349]:
+          - generic [ref=e350]:
+            - img "Estudiantes LP" [ref=e351]
+            - generic [ref=e352]: LIB
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - generic [ref=e355]: 
+              - text: "4"
+            - paragraph [ref=e356]: Títulos
+        - heading "Estudiantes LP" [level=3] [ref=e357]
+        - generic [ref=e358]:
+          - img "Argentina" [ref=e359]
+          - generic [ref=e360]: Argentina
+        - generic [ref=e361]:
+          - generic [ref=e362]:
+            - paragraph [ref=e363]: Ediciones
+            - paragraph [ref=e364]: "17"
+          - generic [ref=e365]:
+            - paragraph [ref=e366]: Votos
+            - paragraph [ref=e367]: "0"
+      - generic [ref=e372] [cursor=pointer]:
+        - generic [ref=e373]:
+          - generic [ref=e374]:
+            - img "Nacional" [ref=e375]
+            - generic [ref=e376]: LIB
+          - generic [ref=e377]:
+            - generic [ref=e378]:
+              - generic [ref=e379]: 
+              - text: "3"
+            - paragraph [ref=e380]: Títulos
+        - heading "Nacional" [level=3] [ref=e381]
+        - generic [ref=e382]:
+          - img "Uruguay" [ref=e383]
+          - generic [ref=e384]: Uruguay
+        - generic [ref=e385]:
+          - generic [ref=e386]:
+            - paragraph [ref=e387]: Ediciones
+            - paragraph [ref=e388]: "51"
+          - generic [ref=e389]:
+            - paragraph [ref=e390]: Votos
+            - paragraph [ref=e391]: "0"
+      - generic [ref=e396] [cursor=pointer]:
+        - generic [ref=e397]:
+          - generic [ref=e398]:
+            - img "Olimpia" [ref=e399]
+            - generic [ref=e400]: LIB
+          - generic [ref=e401]:
+            - generic [ref=e402]:
+              - generic [ref=e403]: 
+              - text: "3"
+            - paragraph [ref=e404]: Títulos
+        - heading "Olimpia" [level=3] [ref=e405]
+        - generic [ref=e406]:
+          - img "Paraguay" [ref=e407]
+          - generic [ref=e408]: Paraguay
+        - generic [ref=e409]:
+          - generic [ref=e410]:
+            - paragraph [ref=e411]: Ediciones
+            - paragraph [ref=e412]: "45"
+          - generic [ref=e413]:
+            - paragraph [ref=e414]: Votos
+            - paragraph [ref=e415]: "0"
+      - generic [ref=e420] [cursor=pointer]:
+        - generic [ref=e421]:
+          - generic [ref=e422]:
+            - img "Manchester United" [ref=e423]
+            - generic [ref=e424]: UCL
+          - generic [ref=e425]:
+            - generic [ref=e426]:
+              - generic [ref=e427]: 
+              - text: "3"
+            - paragraph [ref=e428]: Títulos
+        - heading "Manchester United" [level=3] [ref=e429]
+        - generic [ref=e430]:
+          - img "England" [ref=e431]
+          - generic [ref=e432]: England
+        - generic [ref=e433]:
+          - generic [ref=e434]:
+            - paragraph [ref=e435]: Ediciones
+            - paragraph [ref=e436]: "30"
+          - generic [ref=e437]:
+            - paragraph [ref=e438]: Votos
+            - paragraph [ref=e439]: "0"
+      - generic [ref=e444] [cursor=pointer]:
+        - generic [ref=e445]:
+          - generic [ref=e446]:
+            - img "Inter Milan" [ref=e447]
+            - generic [ref=e448]: UCL
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - generic [ref=e451]: 
+              - text: "3"
+            - paragraph [ref=e452]: Títulos
+        - heading "Inter Milan" [level=3] [ref=e453]
+        - generic [ref=e454]:
+          - img "Italy" [ref=e455]
+          - generic [ref=e456]: Italy
+        - generic [ref=e457]:
+          - generic [ref=e458]:
+            - paragraph [ref=e459]: Ediciones
+            - paragraph [ref=e460]: "25"
+          - generic [ref=e461]:
+            - paragraph [ref=e462]: Votos
+            - paragraph [ref=e463]: "0"
+      - generic [ref=e468] [cursor=pointer]:
+        - generic [ref=e469]:
+          - generic [ref=e470]:
+            - img "Palmeiras" [ref=e471]
+            - generic [ref=e472]: LIB
+          - generic [ref=e473]:
+            - generic [ref=e474]:
+              - generic [ref=e475]: 
+              - text: "3"
+            - paragraph [ref=e476]: Títulos
+        - heading "Palmeiras" [level=3] [ref=e477]
+        - generic [ref=e478]:
+          - img "Brazil" [ref=e479]
+          - generic [ref=e480]: Brazil
+        - generic [ref=e481]:
+          - generic [ref=e482]:
+            - paragraph [ref=e483]: Ediciones
+            - paragraph [ref=e484]: "24"
+          - generic [ref=e485]:
+            - paragraph [ref=e486]: Votos
+            - paragraph [ref=e487]: "0"
+      - generic [ref=e492] [cursor=pointer]:
+        - generic [ref=e493]:
+          - generic [ref=e494]:
+            - img "São Paulo FC" [ref=e495]
+            - generic [ref=e496]: LIB
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - generic [ref=e499]: 
+              - text: "3"
+            - paragraph [ref=e500]: Títulos
+        - heading "São Paulo FC" [level=3] [ref=e501]
+        - generic [ref=e502]:
+          - img "Brazil" [ref=e503]
+          - generic [ref=e504]: Brazil
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - paragraph [ref=e507]: Ediciones
+            - paragraph [ref=e508]: "22"
+          - generic [ref=e509]:
+            - paragraph [ref=e510]: Votos
+            - paragraph [ref=e511]: "0"
+      - generic [ref=e516] [cursor=pointer]:
+        - generic [ref=e517]:
+          - generic [ref=e518]:
+            - img "Grêmio" [ref=e519]
+            - generic [ref=e520]: LIB
+          - generic [ref=e521]:
+            - generic [ref=e522]:
+              - generic [ref=e523]: 
+              - text: "3"
+            - paragraph [ref=e524]: Títulos
+        - heading "Grêmio" [level=3] [ref=e525]
+        - generic [ref=e526]:
+          - img "Brazil" [ref=e527]
+          - generic [ref=e528]: Brazil
+        - generic [ref=e529]:
+          - generic [ref=e530]:
+            - paragraph [ref=e531]: Ediciones
+            - paragraph [ref=e532]: "22"
+          - generic [ref=e533]:
+            - paragraph [ref=e534]: Votos
+            - paragraph [ref=e535]: "0"
+      - generic [ref=e540] [cursor=pointer]:
+        - generic [ref=e541]:
+          - generic [ref=e542]:
+            - img "Flamengo" [ref=e543]
+            - generic [ref=e544]: LIB
+          - generic [ref=e545]:
+            - generic [ref=e546]:
+              - generic [ref=e547]: 
+              - text: "3"
+            - paragraph [ref=e548]: Títulos
+        - heading "Flamengo" [level=3] [ref=e549]
+        - generic [ref=e550]:
+          - img "Brazil" [ref=e551]
+          - generic [ref=e552]: Brazil
+        - generic [ref=e553]:
+          - generic [ref=e554]:
+            - paragraph [ref=e555]: Ediciones
+            - paragraph [ref=e556]: "20"
+          - generic [ref=e557]:
+            - paragraph [ref=e558]: Votos
+            - paragraph [ref=e559]: "0"
+      - generic [ref=e564] [cursor=pointer]:
+        - generic [ref=e565]:
+          - generic [ref=e566]:
+            - img "Santos FC" [ref=e567]
+            - generic [ref=e568]: LIB
+          - generic [ref=e569]:
+            - generic [ref=e570]:
+              - generic [ref=e571]: 
+              - text: "3"
+            - paragraph [ref=e572]: Títulos
+        - heading "Santos FC" [level=3] [ref=e573]
+        - generic [ref=e574]:
+          - img "Brazil" [ref=e575]
+          - generic [ref=e576]: Brazil
+        - generic [ref=e577]:
+          - generic [ref=e578]:
+            - paragraph [ref=e579]: Ediciones
+            - paragraph [ref=e580]: "16"
+          - generic [ref=e581]:
+            - paragraph [ref=e582]: Votos
+            - paragraph [ref=e583]: "0"
+      - generic [ref=e588] [cursor=pointer]:
+        - generic [ref=e589]:
+          - generic [ref=e590]:
+            - img "Benfica" [ref=e591]
+            - generic [ref=e592]: UCL
+          - generic [ref=e593]:
+            - generic [ref=e594]:
+              - generic [ref=e595]: 
+              - text: "2"
+            - paragraph [ref=e596]: Títulos
+        - heading "Benfica" [level=3] [ref=e597]
+        - generic [ref=e598]:
+          - img "Portugal" [ref=e599]
+          - generic [ref=e600]: Portugal
+        - generic [ref=e601]:
+          - generic [ref=e602]:
+            - paragraph [ref=e603]: Ediciones
+            - paragraph [ref=e604]: "43"
+          - generic [ref=e605]:
+            - paragraph [ref=e606]: Votos
+            - paragraph [ref=e607]: "0"
+      - generic [ref=e612] [cursor=pointer]:
+        - generic [ref=e613]:
+          - generic [ref=e614]:
+            - img "Juventus FC" [ref=e615]
+            - generic [ref=e616]: UCL
+          - generic [ref=e617]:
+            - generic [ref=e618]:
+              - generic [ref=e619]: 
+              - text: "2"
+            - paragraph [ref=e620]: Títulos
+        - heading "Juventus FC" [level=3] [ref=e621]
+        - generic [ref=e622]:
+          - img "Italy" [ref=e623]
+          - generic [ref=e624]: Italy
+        - generic [ref=e625]:
+          - generic [ref=e626]:
+            - paragraph [ref=e627]: Ediciones
+            - paragraph [ref=e628]: "37"
+          - generic [ref=e629]:
+            - paragraph [ref=e630]: Votos
+            - paragraph [ref=e631]: "0"
+      - generic [ref=e636] [cursor=pointer]:
+        - generic [ref=e637]:
+          - generic [ref=e638]:
+            - img "FC Porto" [ref=e639]
+            - generic [ref=e640]: UCL
+          - generic [ref=e641]:
+            - generic [ref=e642]:
+              - generic [ref=e643]: 
+              - text: "2"
+            - paragraph [ref=e644]: Títulos
+        - heading "FC Porto" [level=3] [ref=e645]
+        - generic [ref=e646]:
+          - img "Portugal" [ref=e647]
+          - generic [ref=e648]: Portugal
+        - generic [ref=e649]:
+          - generic [ref=e650]:
+            - paragraph [ref=e651]: Ediciones
+            - paragraph [ref=e652]: "37"
+          - generic [ref=e653]:
+            - paragraph [ref=e654]: Votos
+            - paragraph [ref=e655]: "0"
+      - generic [ref=e660] [cursor=pointer]:
+        - generic [ref=e661]:
+          - generic [ref=e662]:
+            - img "Atlético Nacional" [ref=e663]
+            - generic [ref=e664]: LIB
+          - generic [ref=e665]:
+            - generic [ref=e666]:
+              - generic [ref=e667]: 
+              - text: "2"
+            - paragraph [ref=e668]: Títulos
+        - heading "Atlético Nacional" [level=3] [ref=e669]
+        - generic [ref=e670]:
+          - img "Colombia" [ref=e671]
+          - generic [ref=e672]: Colombia
+        - generic [ref=e673]:
+          - generic [ref=e674]:
+            - paragraph [ref=e675]: Ediciones
+            - paragraph [ref=e676]: "25"
+          - generic [ref=e677]:
+            - paragraph [ref=e678]: Votos
+            - paragraph [ref=e679]: "4"
+    - generic [ref=e681]:
+      - button "" [disabled] [ref=e682]:
+        - generic [ref=e683]: 
+      - button "1" [ref=e684] [cursor=pointer]
+      - button "2" [ref=e685] [cursor=pointer]
+      - button "3" [ref=e686] [cursor=pointer]
+      - button "" [ref=e687] [cursor=pointer]:
+        - generic [ref=e688]: 
+  - contentinfo [ref=e689]:
+    - generic [ref=e690]: Champions & Libertadores World Experience
+    - paragraph [ref=e691]: Elite Football Explorer • Comunidad Mundial • 2024

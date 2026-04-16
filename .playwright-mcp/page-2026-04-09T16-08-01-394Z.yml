@@ -1,0 +1,198 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: https://testing.geekqa.net/public_html/public/index.php
+        - img [ref=e5]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "My Orders" [ref=e9] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/my-orders
+            - text: My Orders
+            - generic [ref=e75]: 
+        - listitem [ref=e10]:
+          - link "Wishlist" [ref=e11] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/favorites
+            - text: Wishlist
+            - generic [ref=e76]: 
+        - listitem [ref=e12]:
+          - link "Cart ( 0 )" [ref=e13] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/cart
+            - text: Cart ( 0 )
+            - generic [ref=e77]: 
+        - listitem [ref=e14]:
+          - link "My Account" [ref=e15] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php/SignUp
+            - text: My Account
+            - generic [ref=e78]: 
+    - generic [ref=e16]:
+      - textbox "Search Store" [ref=e17]
+      - img [ref=e18]
+      - list [ref=e19]
+  - generic [ref=e20]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "Find your favourite product" [level=1] [ref=e24]:
+          - text: Find your favourite
+          - text: product
+        - paragraph [ref=e25]:
+          - text: 1. Sign up or login
+          - text: 2. Add your products to the cart
+          - text: 3. Select wrapping
+          - text: 4. Proceed to checkout
+          - text: 5. Make a payment
+        - list [ref=e26]
+      - img [ref=e28]
+    - generic [ref=e82]:
+      - generic [ref=e84]:
+        - generic [ref=e87]:
+          - img [ref=e88]
+          - heading "Computers" [level=5] [ref=e89]
+        - generic [ref=e92]:
+          - img [ref=e93]
+          - heading "Phones" [level=5] [ref=e94]
+        - generic [ref=e97]:
+          - img [ref=e98]
+          - heading "Cameras" [level=5] [ref=e99]
+        - generic [ref=e102]:
+          - img [ref=e103]
+          - heading "Digital Downloads" [level=5] [ref=e104]
+        - generic [ref=e107]:
+          - img [ref=e108]
+          - heading "Gaming" [level=5] [ref=e109]
+        - generic [ref=e112]:
+          - img [ref=e113]
+          - heading "Networking" [level=5] [ref=e114]
+        - generic [ref=e117]:
+          - img [ref=e118]
+          - heading "Cameras" [level=5] [ref=e119]
+      - generic:
+        - button "Previous" [ref=e120] [cursor=pointer]: ‹
+        - button "Next" [ref=e121] [cursor=pointer]: ›
+      - generic [ref=e122]:
+        - button
+        - button
+    - generic [ref=e124]:
+      - heading "Computers" [level=4] [ref=e125]
+      - generic:
+        - link:
+          - /url: javascript:void(0);
+      - paragraph
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - link "Build Your Own Computer Choose what you want,we build it for you! $1200.00" [ref=e130] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - heading "Build Your Own Computer" [level=5] [ref=e131]
+              - paragraph [ref=e132]: Choose what you want,we build it for you!
+              - heading "$1200.00" [level=6] [ref=e133]
+              - text: 
+          - generic [ref=e135] [cursor=pointer]: 
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - img [ref=e138]
+            - link "Lenovo IdeaCentre 6000 All-in-One PC lenovo 1 $500.00" [ref=e139] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - heading "Lenovo IdeaCentre 6000 All-in-One PC" [level=5] [ref=e140]
+              - paragraph [ref=e141]: lenovo 1
+              - heading "$500.00" [level=6] [ref=e142]
+              - text: 
+          - generic [ref=e144] [cursor=pointer]: 
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - img [ref=e147]
+            - link "Apple MacBook Pro 13-inch A groundbreaking Retina display. A new force-sensing trackpad. All-flash architecture. Powerful dual-core and quad-core Intel processors. Together,... $1800.00" [ref=e148] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - heading "Apple MacBook Pro 13-inch" [level=5] [ref=e149]
+              - paragraph [ref=e150]: A groundbreaking Retina display. A new force-sensing trackpad. All-flash architecture. Powerful dual-core and quad-core Intel processors. Together,...
+              - heading "$1800.00" [level=6] [ref=e151]
+              - text: 
+          - generic [ref=e153] [cursor=pointer]: 
+        - generic [ref=e154]:
+          - generic [ref=e155]:
+            - img [ref=e156]
+            - link "HP Spectre XT Pro UltraBook HP Spectre XT Pro UltraBook / Intel Core i5-2467M / 13.3 / 4GB / 128GB / Windows 7 Professional / Laptop $2000.00" [ref=e157] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - heading "HP Spectre XT Pro UltraBook" [level=5] [ref=e158]
+              - paragraph [ref=e159]: HP Spectre XT Pro UltraBook / Intel Core i5-2467M / 13.3 / 4GB / 128GB / Windows 7 Professional / Laptop
+              - heading "$2000.00" [level=6] [ref=e160]
+              - text: 
+          - generic [ref=e162] [cursor=pointer]: 
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - img [ref=e165]
+            - link "GGPC RTX 3070 Gaming PC Intel Core i7 12700F 12 Core - 16GB RGB RAM - 1TB NVMe SSD - NVIDIA GeForce RTX3070 8GB - AX WiFi 6 + Bluetooth - Windows 11 Home $3500.00" [ref=e166] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - heading "GGPC RTX 3070 Gaming PC" [level=5] [ref=e167]
+              - paragraph [ref=e168]: Intel Core i7 12700F 12 Core - 16GB RGB RAM - 1TB NVMe SSD - NVIDIA GeForce RTX3070 8GB - AX WiFi 6 + Bluetooth - Windows 11 Home
+              - heading "$3500.00" [level=6] [ref=e169]
+              - text: 
+          - generic [ref=e171] [cursor=pointer]: 
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - img [ref=e174]
+            - 'link "GGPC GTX 1650 PU Family: AMD Ryzen 5 CPU Model: AMD Ryzen 5 3600 GPU Model: Nvidia GTX 1650 Memory Size: 16GB SSD Capacity: 500 GB HDD Capacity: N/A ... $1500.00" [ref=e175] [cursor=pointer]':
+              - /url: javascript:void(0)
+              - heading "GGPC GTX 1650" [level=5] [ref=e176]
+              - paragraph [ref=e177]: "PU Family: AMD Ryzen 5 CPU Model: AMD Ryzen 5 3600 GPU Model: Nvidia GTX 1650 Memory Size: 16GB SSD Capacity: 500 GB HDD Capacity: N/A ..."
+              - heading "$1500.00" [level=6] [ref=e178]
+              - text: 
+          - generic [ref=e180] [cursor=pointer]: 
+  - contentinfo [ref=e29]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - link [ref=e35] [cursor=pointer]:
+            - /url: https://testing.geekqa.net/public_html/public/index.php
+            - img [ref=e36]
+          - paragraph [ref=e38]: An online shop for geeky stuff
+        - generic [ref=e39]:
+          - link "buggystore@geekqa.com" [ref=e40] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e41]
+            - text: buggystore@geekqa.com
+          - 'link "Phone : (064) 332 1233" [ref=e42] [cursor=pointer]':
+            - /url: ""
+            - img [ref=e43]
+            - text: "Phone : (064) 332 1233"
+          - link "450 Wall Street , USA, New York" [ref=e44] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e45]
+            - text: 450 Wall Street , USA, New York
+      - generic [ref=e46]:
+        - heading "INFORMATION" [level=4] [ref=e47]
+        - list [ref=e48]:
+          - listitem [ref=e49]:
+            - link "New Collection" [ref=e50] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e51]:
+            - link "About Store" [ref=e52] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e53]:
+            - link "Contact Us" [ref=e54] [cursor=pointer]:
+              - /url: ""
+          - listitem [ref=e55]:
+            - link "Latest News" [ref=e56] [cursor=pointer]:
+              - /url: ""
+      - generic [ref=e59]:
+        - heading "ABOUT THE STORE" [level=4] [ref=e60]
+        - paragraph [ref=e61]: This site is a resource of a Software Testing course created by Esteban Balvin. Copyrights reserved. www.geekqa.net
+        - link "www.geekqa.net" [ref=e63] [cursor=pointer]:
+          - /url: ""
+        - generic [ref=e64]:
+          - link [ref=e65] [cursor=pointer]:
+            - /url: https://www.facebook.com/geekqa
+            - img [ref=e66]
+          - link [ref=e67] [cursor=pointer]:
+            - /url: https://www.instagram.com/geekqa/
+            - img [ref=e68]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: https://twitter.com/geekqa
+            - img [ref=e70]
+          - link [ref=e71] [cursor=pointer]:
+            - /url: ""
+            - img [ref=e72]
+          - link [ref=e73] [cursor=pointer]:
+            - /url: https://www.youtube.com/geekqa
+            - img [ref=e74]

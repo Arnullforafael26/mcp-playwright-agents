@@ -1,0 +1,7 @@
+[    2586ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://testing.geekqa.net/public_html/public/assets/images/1.jpg:0
+[   36164ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://testing.geekqa.net/public_html/public/index.php/SignUp:0
+[   36165ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://testing.geekqa.net/public_html/public/index.php/SignUp:0
+[   36396ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://testing.geekqa.net/public_html/public/index.php/assets/images/geekqa_logo.jpeg:0
+[   79388ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://testing.geekqa.net/public_html/public/index.php/SignUp:0
+[   79389ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://testing.geekqa.net/public_html/public/index.php/SignUp:0
+[  103476ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://testing.geekqa.net/public_html/public/assets/images/1.jpg:0
